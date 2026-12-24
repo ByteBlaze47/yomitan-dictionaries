@@ -1,0 +1,2 @@
+# yomitan-dictionaries
+Yomitan dictionaries
